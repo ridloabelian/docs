@@ -19,7 +19,7 @@ Horcrux is a [multi-party-computation (MPC)](https://en.wikipedia.org/wiki/Secur
 > - Secure your validator private key by splitting it across multiple private signer nodes using threshold Ed25519 signatures
 > - Add security and availability without sacrificing block sign performance.
 
-See documentation [here](https://github.com/strangelove-ventures/horcrux/blob/main/docs/migrating.md) to learn how to upgrade your validator infrastructure with Horcrux.
+See the [Horcrux KMS guide](horcrux.md) and the upstream [Horcrux migration docs](https://github.com/strangelove-ventures/horcrux/blob/main/docs/migrating.md) to set up or upgrade your validator infrastructure with Horcrux.
 
 ## Hardware HSM
 
